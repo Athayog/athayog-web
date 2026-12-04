@@ -320,11 +320,11 @@ export default function GroupClassesPage() {
 				<div className="wrap">
 					<Reveal>
 						<div className="section-head">
-							<span className="eyebrow">November 2026 schedule</span>
+							<span className="eyebrow">December 2026 schedule</span>
 							<h2>Group class timetable: Indiranagar</h2>
 							<p className="lead">
 								Morning and evening batches, seven days a week. Pick a
-								time that fits your life. Schedule valid for November
+								time that fits your life. Schedule valid for December
 								2026.
 							</p>
 						</div>
@@ -350,33 +350,33 @@ export default function GroupClassesPage() {
 									</tr>
 									<tr>
 										<td className={styles.tcol}>6:00–7:00</td>
-										<td>Rhythm of being</td>
-										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
-										<td>Hatha Vinyasa</td>
-										<td>Uttama Sadhana (Advance Asana)</td>
-										<td>Yoga with Props</td>
-										<td>Rhythm of being</td>
+										<td>Universal Harmony</td>
 										<td>Transcending Transition</td>
+										<td>Yoga with Props</td>
+										<td>Hatha Vinyasa</td>
+										<td>Rhythm of being</td>
+										<td>Yoga with Props</td>
+										<td>Uttama Sadhana (Advance Asana)</td>
 									</tr>
 									<tr>
 										<td className={styles.tcol}>7:00–8:00</td>
-										<td>Universal Harmony</td>
-										<td>Transcending Transition</td>
-										<td>Yoga with Props</td>
-										<td>Hatha Vinyasa</td>
-										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
-										<td>Hatha Vinyasa</td>
-										<td>Uttama Sadhana (Advance Asana)</td>
-									</tr>
-									<tr>
-										<td className={styles.tcol}>8:00–9:00</td>
-										<td>Yoga with Props</td>
 										<td>Rhythm of being</td>
 										<td>Universal Harmony</td>
 										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
+										<td>Yoga with Props</td>
 										<td>Transcending Transition</td>
 										<td>Uttama Sadhana (Advance Asana)</td>
 										<td>Hatha Vinyasa</td>
+									</tr>
+									<tr>
+										<td className={styles.tcol}>8:00–9:00</td>
+										<td>Hatha Vinyasa</td>
+										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
+										<td>Rhythm of being</td>
+										<td>Transcending Transition</td>
+										<td>Yoga with Props</td>
+										<td>Universal Harmony</td>
+										<td>Transcending Transition</td>
 									</tr>
 									<tr>
 										<td className={styles.tcol}>9:00–10:00</td>
@@ -385,18 +385,18 @@ export default function GroupClassesPage() {
 										<td></td>
 										<td></td>
 										<td></td>
-										<td>Yoga with Props</td>
+										<td>Rhythm of being</td>
 										<td></td>
 									</tr>
 									<tr>
 										<td className={styles.tcol}>9:30–10:30</td>
 										<td>Rhythm of being</td>
+										<td>Hatha Vinyasa</td>
 										<td>Yoga with Props</td>
 										<td>Universal Harmony</td>
-										<td>Transcending Transition</td>
-										<td>Hatha Vinyasa</td>
-										<td></td>
 										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
+										<td></td>
+										<td>Uttama Sadhana (Advance Asana)</td>
 									</tr>
 									<tr>
 										<td className={styles.tcol}>10:00–11:30</td>
@@ -427,22 +427,22 @@ export default function GroupClassesPage() {
 									</tr>
 									<tr>
 										<td className={styles.tcol}>4:00–5:00</td>
-										<td>Hatha Vinyasa</td>
+										<td>Universal Harmony</td>
 										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
 										<td>Rhythm of being</td>
 										<td>Uttama Sadhana (Advance Asana)</td>
 										<td>Transcending Transition</td>
 										<td>Yoga with Props</td>
-										<td>Universal Harmony</td>
+										<td>Rhythm of being</td>
 									</tr>
 									<tr>
 										<td className={styles.tcol}>5:00–6:00</td>
-										<td>Universal Harmony</td>
-										<td>Hatha Vinyasa</td>
-										<td>Yoga with Props</td>
-										<td>Rhythm of being</td>
-										<td>Uttama Sadhana (Advance Asana)</td>
 										<td>Transcending Transition</td>
+										<td>Rhythm of being</td>
+										<td>Universal Harmony</td>
+										<td>Yoga with Props</td>
+										<td>Hatha Vinyasa</td>
+										<td>Rhythm of being</td>
 										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
 									</tr>
 									<tr>
@@ -450,22 +450,22 @@ export default function GroupClassesPage() {
 										<td>Hatha Vinyasa</td>
 										<td>Transcending Transition</td>
 										<td>Rhythm of being</td>
-										<td>Yoga with Props</td>
+										<td>Transcending Transition</td>
 										<td>Universal Harmony</td>
 										<td>Deep Space</td>
-										<td>Rhythm of being</td>
+										<td>Universal Harmony</td>
 									</tr>
 									<tr>
 										<td className={styles.tcol}>7:30–8:30</td>
+										<td>Rhythm of being</td>
+										<td>Universal Harmony</td>
 										<td>Transcending Transition</td>
-										<td>Hatha Vinyasa</td>
-										<td>Yoga with Props</td>
 										<td>Trataka Pranayama</td>
 										<td className={styles.tdPaid}>
 											Aerial Yoga (paid)
 										</td>
-										<td>Rhythm of being</td>
-										<td>Uttama Sadhana (Advance Asana)</td>
+										<td>Universal Harmony</td>
+										<td>Yoga with Props</td>
 									</tr>
 								</tbody>
 							</table>
