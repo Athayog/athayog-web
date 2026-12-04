@@ -1067,7 +1067,7 @@ export default function GroupClassesPage() {
 						<Reveal>
 							<a
 								className={styles.ex}
-								href="/schedule-group-classes.pdf"
+								href="/Schedule_December.pdf"
 								target="_blank"
 								rel="noopener noreferrer"
 							>
