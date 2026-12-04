@@ -148,15 +148,37 @@
 
 /* schedule */
 .schedWrap {
+	width: 100%;
+	max-width: 100%;
 	overflow-x: auto;
+	overflow-y: hidden;
+	-webkit-overflow-scrolling: touch;
+	touch-action: pan-x pan-y;
+	overscroll-behavior-x: contain;
 	border: 1px solid var(--line);
 	border-radius: 5px;
 	background: var(--parchment);
+	scrollbar-width: thin;
+	scrollbar-color: var(--brand-deep) var(--sand);
+}
+
+.schedWrap::-webkit-scrollbar {
+	height: 8px;
+}
+
+.schedWrap::-webkit-scrollbar-track {
+	background: var(--sand);
+}
+
+.schedWrap::-webkit-scrollbar-thumb {
+	background: var(--brand-deep);
+	border-radius: 999px;
 }
 
 .sched {
 	width: 100%;
-	border-collapse: collapse;
+	border-collapse: separate;
+	border-spacing: 0;
 	font-size: 0.8rem;
 	min-width: 820px;
 }
@@ -178,9 +200,19 @@
 	letter-spacing: 0.03em;
 	position: sticky;
 	top: 0;
+	z-index: 2;
+}
+
+.sched thead th.tcol {
+	background: var(--brand-dark);
+	color: var(--cream);
+	z-index: 3;
 }
 
 .tcol {
+	position: sticky;
+	left: 0;
+	z-index: 1;
 	font-family: var(--font-label);
 	font-size: 0.68rem;
 	letter-spacing: 0.02em;
@@ -188,6 +220,7 @@
 	white-space: nowrap;
 	background: var(--cream);
 	font-weight: 500;
+	box-shadow: 2px 0 6px -2px rgba(43, 46, 36, 0.14);
 }
 
 .sec td {
