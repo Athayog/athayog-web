@@ -492,7 +492,7 @@ export default function GroupClassesPage() {
 					</div>
 					<div style={{ marginTop: 22 }}>
 						<a
-							href="/schedule-group-classes.pdf"
+							href="/Schedule_December.pdf"
 							className="btn btn-ghost"
 							target="_blank"
 							rel="noopener noreferrer"
