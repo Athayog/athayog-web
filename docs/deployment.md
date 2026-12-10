@@ -76,6 +76,13 @@ lockfile and rerun the audit gate. The December 2026 audit fix updated
 `cross-spawn` to 7.1.2 and `websocket-driver` to 0.8.3 within their existing
 parent ranges.
 
+The follow-up audit updated ESLint and its TypeScript tooling, plus
+`fast-xml-parser`, `node-forge`, and `protobufjs`. The version-scoped
+`uuid` override resolves older Firebase Admin, Google GAX and request
+dependency ranges to the patched CommonJS-compatible 11.1.1 release. Remove the
+override when those dependency ranges allow a patched version without it.
+Use `npm audit` to verify all severities after dependency upgrades.
+
 Reserve exceptions for advisories without a viable patch. Document the reason
 and what would clear the exception, then remove it when a fix ships.
 
