@@ -19,6 +19,7 @@ const indexedPages = [
 	"/picnics",
 	"/blogs",
 	"/contact-us",
+	"/tattva-yoga-retreat-kerala",
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {

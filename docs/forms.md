@@ -51,7 +51,7 @@ const form = useForm({
    (`x-forwarded-for`), max 5 requests per 60s → `429`.
    ⚠️ In-memory means it resets per serverless instance and can be bypassed;
    acceptable for a lead form, not a security boundary.
-2. **Validate**: `bodySchema` — `collection` must be one of the 15 allowed
+2. **Validate**: `bodySchema` — `collection` must be one of the registered
    names (Zod enum), `data` is a record. Returns `400` with Zod issues on
    failure.
 3. **Write**: `db.collection(collection).add({ ...data, createdAt })`.
@@ -80,6 +80,7 @@ const form = useForm({
 | `personal_training_indiranagar` | New Personal Training Lead (Landing Page) | `/ld/personal-yoga-training-indiranagar` YogaProgramHeroSection            |
 | `ryt200_non_residential`        | New RYT 200 Non-Residential Lead          | `/ld/yoga-teacher-training-ryt-200-non-residential` YogaProgramHeroSection |
 | `ryt_residential`               | New Residential TTC Lead                  | `/ld/residential-yoga-teacher-training` YogaProgramHeroSection             |
+| `tattvaRetreat`                 | New TATTVA Retreat Reservation Enquiry    | `/tattva-yoga-retreat-kerala`                                              |
 | `ttc_online`                    | New Online TTC Lead                       | `/ld/yoga-ttc-online-certification` TtcOnlineLdForm                        |
 
 **Both** the Zod `collectionSchema` enum and the `formConfigs` map live in
@@ -91,6 +92,15 @@ const form = useForm({
 > (the error is only logged). Every lead form must have a subject here, and
 > email delivery must be confirmed in the Resend dashboard, not by the HTTP
 > status. `deleteAccount` is the only intentionally silent collection.
+
+### TATTVA retreat reservations
+
+The [TATTVA reservation form](../src/app/tattva-yoga-retreat-kerala/ReservationForm.tsx)
+posts to `tattvaRetreat`. The
+[shared retreat schema](../src/lib/forms/tattva.ts) validates the guest’s name,
+WhatsApp number, travel party, room preference and optional departure city.
+After the enquiry is saved, the guest can open WhatsApp with a prefilled
+message to continue the conversation. The form collects enquiries only.
 
 ## Submit feedback (confirmation, toast, conversions)
 
