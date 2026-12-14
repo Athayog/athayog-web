@@ -3,6 +3,7 @@ import { z } from "zod";
 import { getAdminFirestore } from "@/lib/firebaseAdmin";
 import { sendFormEmail } from "@/lib/forms/email";
 import { strings, optional } from "@/lib/forms/schemas";
+import { tattvaReservationSchema } from "@/lib/forms/tattva";
 
 const rateMap = new Map<string, number>();
 
@@ -24,6 +25,7 @@ const formConfigs = {
 	},
 	ryt200_non_residential: { subject: "New RYT 200 Non-Residential Lead" },
 	ryt_residential: { subject: "New Residential TTC Lead" },
+	tattvaRetreat: { subject: "New TATTVA Retreat Reservation Enquiry" },
 	ttc_online: { subject: "New Online TTC Lead" },
 } as const;
 
@@ -43,6 +45,7 @@ const collectionSchema = z.enum([
 	"ryt200_non_residential",
 	"ryt_residential",
 	"trialClasses",
+	"tattvaRetreat",
 	"ttc_online",
 ]);
 
@@ -74,10 +77,16 @@ const dataSchema = z
 	})
 	.passthrough();
 
-const bodySchema = z.object({
-	collection: collectionSchema,
-	data: dataSchema,
-});
+const bodySchema = z.discriminatedUnion("collection", [
+	z.object({
+		collection: collectionSchema.exclude(["tattvaRetreat"]),
+		data: dataSchema,
+	}),
+	z.object({
+		collection: z.literal(collectionSchema.enum.tattvaRetreat),
+		data: tattvaReservationSchema,
+	}),
+]);
 
 export async function POST(request: NextRequest) {
 	const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";

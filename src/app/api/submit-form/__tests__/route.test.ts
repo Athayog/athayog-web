@@ -53,6 +53,48 @@ describe("POST /api/submit-form", () => {
 		expect(mockAdd).toHaveBeenCalled();
 	});
 
+	it("stores a TATTVA reservation enquiry and emails the configured recipient", async () => {
+		const { sendFormEmail } = await import("@/lib/forms/email");
+		const data = {
+			name: "Anita",
+			phone: "+44 7700 900123",
+			party: "Two of us",
+			room: "Private",
+			city: "London",
+		};
+		const request = createRequest({ collection: "tattvaRetreat", data });
+
+		const response = await POST(request as Parameters<typeof POST>[0]);
+
+		expect(response.status).toBe(201);
+		expect(mockCollection).toHaveBeenCalledWith("tattvaRetreat");
+		expect(mockAdd).toHaveBeenCalledWith(expect.objectContaining(data));
+		expect(sendFormEmail).toHaveBeenCalledWith(
+			expect.objectContaining({
+				to: "info@athayogliving.com",
+				subject: "New TATTVA Retreat Reservation Enquiry",
+			}),
+		);
+	});
+
+	it("rejects incomplete TATTVA enquiries before writing them", async () => {
+		const request = createRequest({
+			collection: "tattvaRetreat",
+			data: {
+				name: "Anita",
+				phone: "123",
+				party: "Two of us",
+				room: "Private",
+				city: "",
+			},
+		});
+
+		const response = await POST(request as Parameters<typeof POST>[0]);
+
+		expect(response.status).toBe(400);
+		expect(mockAdd).not.toHaveBeenCalled();
+	});
+
 	it("uses the server-configured recipient and subject", async () => {
 		const { sendFormEmail } = await import("@/lib/forms/email");
 		const req = createRequest({

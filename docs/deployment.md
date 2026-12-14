@@ -70,15 +70,14 @@ git-ignored. Keep both in sync.
 ### Accepted advisories
 
 `scripts/audit-gate.mjs` fails CI on any HIGH/CRITICAL advisory that is not in
-its `ACCEPTED` map. The map exists because some advisories have **no patched
-release at all**, so a raw `npm audit --audit-level=high` can never pass and
-eventually gets ignored. Each entry must carry a reason and a way out:
+its `ACCEPTED` map. The map is currently empty. When a patched version fits
+the parent package's range, update the affected transitive dependencies in the
+lockfile and rerun the audit gate. The December 2026 audit fix updated
+`cross-spawn` to 7.1.2 and `websocket-driver` to 0.8.3 within their existing
+parent ranges.
 
-| Advisory              | Package      | Why it is accepted                                                                                                           |
-| --------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------- |
-| `GHSA-86w9-cpqp-85rv` | `node-forge` | No patched `node-forge` release exists. The only npm fix is `firebase-admin` 14, which breaks the Vercel build (CJS/`jose`). |
-
-Remove an entry as soon as a fix ships. Never add one just to turn a build green.
+Reserve exceptions for advisories without a viable patch. Document the reason
+and what would clear the exception, then remove it when a fix ships.
 
 ## Scripts
 

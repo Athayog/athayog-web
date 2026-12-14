@@ -80,7 +80,7 @@ paragraphs. Plain text without the markers renders as before.
 | File                          | What it does                                                                                                                                                                      |
 | ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `src/app/robots.ts`           | Blocks AI crawlers (GPTBot, ClaudeBot, Google-Extended, etc.) entirely; allows search engines; disallows `/login`, `/account`, `/payment-success`, `/thank-you`, `/athayog-app/*` |
-| `src/app/sitemap.ts`          | `indexedPages` array (14 static paths) + all Prismic blog posts                                                                                                                   |
+| `src/app/sitemap.ts`          | `indexedPages` array (15 static paths) + all Prismic blog posts                                                                                                                   |
 | `src/app/opengraph-image.tsx` | Dynamic OG image (next/og, Edge runtime)                                                                                                                                          |
 | `public/manifest.json`        | PWA manifest (brand name/colors)                                                                                                                                                  |
 | `src/app/layout.tsx`          | Root metadata (title template, OG, twitter), `google-site-verification`                                                                                                           |
@@ -108,3 +108,10 @@ paragraphs. Plain text without the markers renders as before.
 - Sitemap/robots → edit `src/app/sitemap.ts` / `src/app/robots.ts` and rebuild.
 - OG image → `src/app/opengraph-image.tsx` (brand colors/tokens from
   `globals.css`).
+- TATTVA retreat → update the copy and itinerary in
+  [the landing page](../src/app/tattva-yoga-retreat-kerala/page.tsx) and
+  replace images in `public/tattva-retreat/` as needed. The public route,
+  canonical and sitemap use `/tattva-yoga-retreat-kerala`.
+  For visual updates, compare the page with the supplied HTML preview. The
+  retreat palette uses the `--tattva-*` tokens in `src/app/globals.css`.
+  The landing page loads Newsreader and Open Sans for the retreat content.
