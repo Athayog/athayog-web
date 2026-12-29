@@ -1,10 +1,10 @@
 import type { RichTextField, RTNode, RTTextNode } from "@prismicio/client";
-import type { JSXMapSerializer } from "@prismicio/react";
+import type { RichTextComponents } from "@prismicio/react";
 import { PrismicRichText, PrismicLink } from "@prismicio/react";
 import { paragraphBlock, splitTableBlock, type TableData } from "@/lib/blog";
 import styles from "@/components/RichTextBlog.module.css";
 
-const richTextComponents: JSXMapSerializer = {
+const richTextComponents: RichTextComponents = {
 	heading1: ({ children }) => (
 		<h1
 			style={{

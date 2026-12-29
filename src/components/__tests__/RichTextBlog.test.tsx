@@ -1,20 +1,7 @@
-import { describe, it, expect, vi } from "vitest";
+import { describe, it, expect } from "vitest";
 import { render, screen } from "@testing-library/react";
 import type { RichTextField } from "@prismicio/client";
 import { RichTextBlog } from "@/components/RichTextBlog";
-
-vi.mock("@prismicio/react", () => ({
-	PrismicRichText: ({ field }: { field: { type: string; text?: string }[] }) => (
-		<>
-			{field.map((block, i) => (
-				<p key={i} data-testid="rich-paragraph">
-					{block.text}
-				</p>
-			))}
-		</>
-	),
-	PrismicLink: ({ children }: { children: React.ReactNode }) => <>{children}</>,
-}));
 
 function tableField(text: string): RichTextField {
 	return [{ type: "paragraph", text, spans: [] }] as RichTextField;
