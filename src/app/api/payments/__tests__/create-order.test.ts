@@ -1,9 +1,11 @@
 // @vitest-environment node
 import { describe, it, expect, vi, beforeEach } from "vitest";
+import { http, HttpResponse } from "msw";
+import { setupServer } from "msw/node";
 import { NextRequest } from "next/server";
 import { POST } from "../create-order/route";
 import { verifySessionCookie } from "@/lib/firebaseAdmin";
-import { getPlan, getActivePlans } from "@/lib/razorpay";
+import { createPaymentDoc, getPlan, getActivePlans } from "@/lib/razorpay";
 import type { DecodedIdToken } from "firebase-admin/auth";
 import type { Plan } from "@/lib/razorpay";
 
@@ -20,6 +22,72 @@ vi.mock("@/lib/razorpay", () => ({
 describe("POST /api/payments/create-order", () => {
 	beforeEach(() => {
 		vi.clearAllMocks();
+	});
+
+	it("creates a Razorpay order at the stored price for the signed-in user", async ({
+		onTestFinished,
+	}) => {
+		const plan: Plan = {
+			id: "group-monthly",
+			name: "Monthly",
+			subtotal: 1000,
+			gstPercent: 18,
+			total: 1180,
+			duration: "1 month",
+			category: "group",
+			active: true,
+			sortOrder: 1,
+		};
+		vi.mocked(verifySessionCookie).mockResolvedValueOnce({
+			uid: "user-123",
+		} as DecodedIdToken);
+		vi.mocked(getActivePlans).mockResolvedValueOnce([plan]);
+		vi.mocked(getPlan).mockResolvedValueOnce(plan);
+		vi.mocked(createPaymentDoc).mockResolvedValueOnce("payment-1");
+		vi.stubEnv("NEXT_PUBLIC_RAZORPAY_KEY_ID", "rzp_test_key");
+		vi.stubEnv("RAZORPAY_KEY_SECRET", "test-secret");
+
+		let order: unknown;
+		const server = setupServer(
+			http.post("https://api.razorpay.com/v1/orders", async ({ request }) => {
+				order = await request.json();
+				return HttpResponse.json({
+					id: "order_1",
+					amount: 118000,
+					currency: "INR",
+				});
+			}),
+		);
+		onTestFinished(() => {
+			server.close();
+			vi.unstubAllEnvs();
+		});
+		server.listen({ onUnhandledRequest: "error" });
+
+		const req = new NextRequest("http://localhost:3000/api/payments/create-order", {
+			method: "POST",
+			body: JSON.stringify({ planId: plan.id, amount: 1 }),
+		});
+		req.cookies.set("__session", "valid-session");
+		const res = await POST(req);
+		expect(res.status).toBe(201);
+		expect(order).toMatchObject({
+			amount: 118000,
+			currency: "INR",
+			notes: { planId: plan.id, userId: "user-123" },
+		});
+		expect(createPaymentDoc).toHaveBeenCalledWith({
+			plan,
+			userId: "user-123",
+			razorpayOrderId: "order_1",
+		});
+		expect(await res.json()).toEqual({
+			razorpayOrderId: "order_1",
+			amount: 118000,
+			currency: "INR",
+			keyId: "rzp_test_key",
+			docId: "payment-1",
+		});
 	});
 
 	it("returns 401 when __session cookie is missing", async () => {
