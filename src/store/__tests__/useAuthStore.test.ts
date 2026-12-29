@@ -1,6 +1,7 @@
-import { describe, it, expect, vi, beforeEach } from "vitest";
+import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import useAuthStore from "../useAuthStore";
-import type { User } from "firebase/auth";
+import { signInWithGoogle } from "@/lib/auth";
+import type { ConfirmationResult, User } from "firebase/auth";
 
 vi.mock("@/lib/firebase", () => ({
 	auth: {
@@ -22,6 +23,10 @@ vi.mock("firebase/firestore", () => ({
 }));
 
 describe("useAuthStore", () => {
+	afterEach(() => {
+		vi.unstubAllGlobals();
+	});
+
 	beforeEach(() => {
 		vi.clearAllMocks();
 		useAuthStore.setState({
@@ -59,10 +64,47 @@ describe("useAuthStore", () => {
 		expect(useAuthStore.getState().error).toBeNull();
 	});
 
+	it.each(["Google", "OTP"])(
+		"posts the Firebase token after %s login",
+		async (method) => {
+			const user = {
+				uid: "user-123",
+				getIdToken: async () => "firebase-token",
+			} as User;
+			vi.stubGlobal("fetch", vi.fn().mockResolvedValue(new Response()));
+
+			if (method === "Google") {
+				vi.mocked(signInWithGoogle).mockResolvedValueOnce(user);
+				await useAuthStore.getState().handleSignIn();
+			} else {
+				useAuthStore.setState({
+					confirmationResult: {
+						confirm: vi.fn().mockResolvedValue({ user }),
+						verificationId: "test",
+					} as ConfirmationResult,
+				});
+				await useAuthStore.getState().handleSignInWithOtp("123456");
+			}
+
+			expect(fetch).toHaveBeenCalledWith(
+				"/api/auth/session",
+				expect.objectContaining({
+					method: "POST",
+					body: JSON.stringify({ idToken: "firebase-token" }),
+				}),
+			);
+			expect(useAuthStore.getState()).toMatchObject({
+				isAuthenticated: true,
+				loading: false,
+				userSnapshot: { uid: user.uid },
+			});
+		},
+	);
+
 	it("handles successful sign out via handleLogout", async () => {
 		const { signOutUser } = await import("@/lib/auth");
 		vi.mocked(signOutUser).mockResolvedValueOnce(undefined);
-		globalThis.fetch = vi.fn().mockResolvedValueOnce(new Response());
+		vi.stubGlobal("fetch", vi.fn().mockResolvedValueOnce(new Response()));
 
 		useAuthStore.setState({
 			isAuthenticated: true,
