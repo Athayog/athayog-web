@@ -10,7 +10,7 @@ import { zodField } from "@/lib/forms/validate";
 import styles from "@/app/ld/group-classes-indiranagar/GroupClassesLd.module.css";
 
 const WHATSAPP_HREF =
-	"https://wa.me/919611771434?text=Hi%2C%20I%27d%20like%20details%20on%20your%20group%20yoga%20classes%20in%20Indiranagar%20-%20batch%20timings%2C%20trial%20and%20fees.";
+	"https://wa.me/918690333111?text=Hi%2C%20I%27d%20like%20details%20on%20your%20group%20yoga%20classes%20in%20Indiranagar%20-%20batch%20timings%2C%20trial%20and%20fees.";
 
 const SUCCESS_MESSAGE =
 	"Thank you. We have your details and will share today's available batches, trial and fee details shortly.";

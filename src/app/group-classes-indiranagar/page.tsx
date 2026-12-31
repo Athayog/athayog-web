@@ -825,7 +825,7 @@ export default function GroupClassesPage() {
 									No. 3293, 1st Floor, 12th Main, HAL 2nd Stage,
 									Indiranagar, Bengaluru, Karnataka 560038
 								</p>
-								<p>+91 9611771434 · info@athayogliving.com</p>
+								<p>+91 86903 33111 · info@athayogliving.com</p>
 								<p style={{ fontSize: "0.9rem" }}>
 									Easy to reach from Domlur, CV Raman Nagar, Koramangala
 									&amp; nearby.
@@ -1113,7 +1113,7 @@ export default function GroupClassesPage() {
 								Register Now
 							</PaymentModal>
 							<a
-								href="https://wa.me/919611771434"
+								href="https://wa.me/918690333111"
 								className="btn btn-light"
 							>
 								WhatsApp Us

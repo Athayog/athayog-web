@@ -34,15 +34,19 @@ describe("ld/festive-offer-indiranagar page", () => {
 		}
 	});
 
-	it("uses the site phone number, never the second number from the mockup", () => {
+	it("uses the site phone number for contact links", () => {
 		render(<FestiveOfferPage />);
 		const links = screen.getAllByRole("link");
-		expect(links.some((a) => a.getAttribute("href") === "tel:+919611771434")).toBe(
+		expect(links.some((a) => a.getAttribute("href") === "tel:+918690333111")).toBe(
 			true,
 		);
-		expect(
-			links.some((a) => (a.getAttribute("href") || "").includes("8690333111")),
-		).toBe(false);
+		for (const link of links) {
+			const href = link.getAttribute("href") ?? "";
+			if (href.startsWith("tel:")) expect(href).toBe("tel:+918690333111");
+			if (href.startsWith("https://wa.me/")) {
+				expect(new URL(href).pathname).toBe("/918690333111");
+			}
+		}
 	});
 
 	it("exposes the claim anchor and the FAQ for structured data", () => {

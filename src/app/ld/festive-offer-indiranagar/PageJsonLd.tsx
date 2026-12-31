@@ -44,7 +44,7 @@ export default function PageJsonLd() {
 				name: "Athayog Living, Indiranagar",
 				parentOrganization: { "@id": "https://athayogliving.com/#org" },
 				url: PAGE_URL,
-				telephone: "+91-9611771434",
+				telephone: "+91-8690333111",
 				email: "info@athayogliving.com",
 				priceRange: "\u20B9\u20B9",
 				hasMap: "https://maps.app.goo.gl/JpW1wbeDugHRp3ZKA",

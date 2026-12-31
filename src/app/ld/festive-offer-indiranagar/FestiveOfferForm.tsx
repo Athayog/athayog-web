@@ -12,7 +12,7 @@ import { zodField } from "@/lib/forms/validate";
 import styles from "@/app/ld/festive-offer-indiranagar/FestiveOffer.module.css";
 
 const WHATSAPP_HREF =
-	"https://wa.me/919611771434?text=Hi%2C%20I%27d%20like%20to%20claim%20the%20Dussehra%20%26%20Diwali%20yoga%20offer%20at%20Athayog%20Living.";
+	"https://wa.me/918690333111?text=Hi%2C%20I%27d%20like%20to%20claim%20the%20Dussehra%20%26%20Diwali%20yoga%20offer%20at%20Athayog%20Living.";
 
 const SUCCESS_MESSAGE =
 	"Thank you. We have your details and will confirm your festive rate and batch timing shortly.";

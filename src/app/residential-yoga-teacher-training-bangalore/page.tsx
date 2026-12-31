@@ -123,10 +123,10 @@ export default function ResidentialYogaTeacherTrainingPage() {
 								Enroll Now
 							</a>
 							<a
-								href="https://wa.me/919611771434"
+								href="https://wa.me/918690333111"
 								className="btn btn-ghost"
 							>
-								WhatsApp +91 96117 71434
+								WhatsApp +91 86903 33111
 							</a>
 						</div>
 						<div className={styles.chips}>
@@ -405,7 +405,7 @@ export default function ResidentialYogaTeacherTrainingPage() {
 					</Reveal>
 					<p className={styles.reassure}>
 						Limited places per batch.{" "}
-						<a href="https://wa.me/919611771434">
+						<a href="https://wa.me/918690333111">
 							WhatsApp us for the next start date →
 						</a>
 					</p>
@@ -524,7 +524,7 @@ export default function ResidentialYogaTeacherTrainingPage() {
 									No. 3293, 1st Floor, 12th Main, HAL 2nd Stage,
 									Indiranagar, Bengaluru, Karnataka 560038
 								</p>
-								<p>+91 9611771434 · info@athayogliving.com</p>
+								<p>+91 86903 33111 · info@athayogliving.com</p>
 								<a
 									className={styles.direction}
 									href="https://maps.app.goo.gl/JpW1wbeDugHRp3ZKA"
@@ -627,13 +627,13 @@ export default function ResidentialYogaTeacherTrainingPage() {
 								Enroll Now
 							</a>
 							<a
-								href="https://wa.me/919611771434"
+								href="https://wa.me/918690333111"
 								className="btn btn-light"
 							>
 								WhatsApp Us
 							</a>
-							<a href="tel:+919611771434" className="btn btn-light">
-								Call +91 96117 71434
+							<a href="tel:+918690333111" className="btn btn-light">
+								Call +91 86903 33111
 							</a>
 						</div>
 						<p className={styles.micro}>Train · live · teach · transform</p>

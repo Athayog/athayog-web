@@ -7,7 +7,7 @@ import PageJsonLd from "@/app/ld/festive-offer-indiranagar/PageJsonLd";
 import styles from "@/app/ld/festive-offer-indiranagar/FestiveOffer.module.css";
 
 const WHATSAPP_HREF =
-	"https://wa.me/919611771434?text=Hi%2C%20I%27d%20like%20to%20claim%20the%20Dussehra%20%26%20Diwali%20yoga%20offer%20at%20Athayog%20Living.";
+	"https://wa.me/918690333111?text=Hi%2C%20I%27d%20like%20to%20claim%20the%20Dussehra%20%26%20Diwali%20yoga%20offer%20at%20Athayog%20Living.";
 
 const STRIP = [
 	{ strong: "Save up to 19%", rest: "" },
@@ -321,8 +321,8 @@ export default function FestiveOfferPage() {
 							>
 								WhatsApp Us
 							</a>
-							<a href="tel:+919611771434" className="btn btn-light">
-								Call 96117 71434
+							<a href="tel:+918690333111" className="btn btn-light">
+								Call 86903 33111
 							</a>
 						</div>
 						<p className={styles.motto}>A Sanctum For The Spirit</p>
@@ -331,7 +331,7 @@ export default function FestiveOfferPage() {
 			</section>
 
 			<div className={styles.stickyCta}>
-				<a href="tel:+919611771434" className={`btn ${styles.stickyCall}`}>
+				<a href="tel:+918690333111" className={`btn ${styles.stickyCall}`}>
 					Call
 				</a>
 				<a

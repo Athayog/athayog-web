@@ -6,10 +6,10 @@ import { MessageCircle, Phone, X } from "lucide-react";
 import { onConsentChange, readConsent } from "@/lib/consent";
 import styles from "@/components/ContactFab.module.css";
 
-const PHONE_DISPLAY = "+91 96117 71434";
-const TEL_HREF = "tel:+919611771434";
+const PHONE_DISPLAY = "+91 86903 33111";
+const TEL_HREF = "tel:+918690333111";
 const WHATSAPP_HREF =
-	"https://wa.me/919611771434?text=Hi%20Athayog%2C%20I%20have%20a%20question.";
+	"https://wa.me/918690333111?text=Hi%20Athayog%2C%20I%20have%20a%20question.";
 const HIDDEN_PATHS = new Set(["/login", "/payment-success", "/thank-you"]);
 
 function isHiddenPath(pathname: string): boolean {

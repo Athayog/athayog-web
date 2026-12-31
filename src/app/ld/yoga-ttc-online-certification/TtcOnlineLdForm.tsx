@@ -10,7 +10,7 @@ import { zodField } from "@/lib/forms/validate";
 import styles from "@/app/ld/yoga-ttc-online-certification/TtcOnlineLd.module.css";
 
 const WHATSAPP_HREF =
-	"https://wa.me/919611771434?text=Hi%2C%20I%27d%20like%20details%20on%20the%20Online%20Yoga%20Teacher%20Training%20-%20cohort%20dates%2C%20eligibility%20and%20fees.";
+	"https://wa.me/918690333111?text=Hi%2C%20I%27d%20like%20details%20on%20the%20Online%20Yoga%20Teacher%20Training%20-%20cohort%20dates%2C%20eligibility%20and%20fees.";
 
 const SUCCESS_MESSAGE =
 	"Thank you. We have your details and will guide you on eligibility, schedule fit and the application for the next cohort.";
