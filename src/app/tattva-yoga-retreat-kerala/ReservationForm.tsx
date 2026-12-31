@@ -14,7 +14,7 @@ import {
 import styles from "@/app/tattva-yoga-retreat-kerala/Tattva.module.css";
 
 const collection = "tattvaRetreat";
-const whatsapp = "https://wa.me/919611771434";
+const whatsapp = "https://wa.me/918690333111";
 const fieldDefinitions = [
 	{ name: "party", label: "Who is travelling?", options: tattvaPartyOptions },
 	{ name: "room", label: "Room", options: tattvaRoomOptions },

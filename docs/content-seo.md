@@ -1,5 +1,11 @@
 # Content (Prismic blogs) & SEO
 
+## Website contact number
+
+Use **+91 86903 33111** for calls and WhatsApp Business across pages, forms,
+the footer, floating buttons, metadata and structured data. Link to
+`tel:+918690333111` and `https://wa.me/918690333111`, preserving any prefilled message.
+
 ## Prismic (blogs)
 
 Blog content lives in **Prismic** (custom type `blog_post`), not in the repo.

@@ -7,7 +7,7 @@ import styles from "@/app/ld/yoga-ttc-online-certification/TtcOnlineLd.module.cs
 const APPLY_HREF = "/contact-us";
 
 const WHATSAPP_HREF =
-	"https://wa.me/919611771434?text=Hi%2C%20I%27d%20like%20details%20on%20the%20Online%20Yoga%20Teacher%20Training%20-%20cohort%20dates%2C%20eligibility%20and%20fees.";
+	"https://wa.me/918690333111?text=Hi%2C%20I%27d%20like%20details%20on%20the%20Online%20Yoga%20Teacher%20Training%20-%20cohort%20dates%2C%20eligibility%20and%20fees.";
 
 const HERO_POINTS = [
 	"Live interactive classes",
@@ -525,7 +525,7 @@ export default function TtcOnlineLdPage() {
 
 			<div className={styles.stickyCta}>
 				<span className={styles.stickyMeta}>Online TTC · live cohorts</span>
-				<a href="tel:+919611771434" className={`btn ${styles.stickyCall}`}>
+				<a href="tel:+918690333111" className={`btn ${styles.stickyCall}`}>
 					Call
 				</a>
 				<a href={APPLY_HREF} className="btn btn-cream">

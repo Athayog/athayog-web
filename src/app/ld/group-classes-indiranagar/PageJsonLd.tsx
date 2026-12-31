@@ -49,7 +49,7 @@ export default function PageJsonLd() {
 				parentOrganization: { "@id": "https://athayogliving.com/#org" },
 				url: PAGE_URL,
 				image: "https://athayogliving.com/images/landing/landing-page-hero-11.jpg",
-				telephone: "+91-9611771434",
+				telephone: "+91-8690333111",
 				email: "info@athayogliving.com",
 				priceRange: "\u20B9\u20B9",
 				hasMap: "https://maps.app.goo.gl/JpW1wbeDugHRp3ZKA",

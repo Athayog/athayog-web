@@ -9,7 +9,7 @@ const MAP_SRC =
 	"https://www.google.com/maps?q=Athayog%20Living%20Indiranagar%20Bengaluru&output=embed";
 
 const WHATSAPP_HREF =
-	"https://wa.me/919611771434?text=Hi%2C%20I%27d%20like%20details%20on%20your%20group%20yoga%20classes%20in%20Indiranagar%20-%20batch%20timings%2C%20trial%20and%20fees.";
+	"https://wa.me/918690333111?text=Hi%2C%20I%27d%20like%20details%20on%20your%20group%20yoga%20classes%20in%20Indiranagar%20-%20batch%20timings%2C%20trial%20and%20fees.";
 
 const HERO_POINTS = [
 	"Small batch group classes",
@@ -459,7 +459,7 @@ export default function GroupClassesLdPage() {
 									Koramangala and nearby.
 								</p>
 								<p>
-									Call: <strong>9611771434</strong> ·
+									Call: <strong>86903 33111</strong> ·
 									info@athayogliving.com
 								</p>
 								<a
@@ -553,8 +553,8 @@ export default function GroupClassesLdPage() {
 							>
 								WhatsApp Us
 							</a>
-							<a href="tel:+919611771434" className="btn btn-light">
-								Call 96117 71434
+							<a href="tel:+918690333111" className="btn btn-light">
+								Call 86903 33111
 							</a>
 						</div>
 						<p className={styles.motto}>A Sanctum For The Spirit</p>
@@ -563,7 +563,7 @@ export default function GroupClassesLdPage() {
 			</section>
 
 			<div className={styles.stickyCta}>
-				<a href="tel:+919611771434" className={`btn ${styles.stickyCall}`}>
+				<a href="tel:+918690333111" className={`btn ${styles.stickyCall}`}>
 					Call
 				</a>
 				<a

@@ -247,10 +247,10 @@ export default function NonResidentialYogaPage() {
 					},
 				]}
 				onPrimaryCtaClick={() => {
-					window.open("tel:+919611771434", "_self");
+					window.open("tel:+918690333111", "_self");
 				}}
 				onSecondaryCtaClick={() => {
-					window.open("https://wa.me/+919611771434", "_blank");
+					window.open("https://wa.me/+918690333111", "_blank");
 				}}
 			/>
 		</main>

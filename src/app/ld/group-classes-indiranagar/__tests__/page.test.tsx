@@ -24,17 +24,21 @@ describe("ld/group-classes-indiranagar page", () => {
 	it("uses the site phone number for call and WhatsApp CTAs", () => {
 		render(<GroupClassesLdPage />);
 		const links = screen.getAllByRole("link");
-		expect(links.some((a) => a.getAttribute("href") === "tel:+919611771434")).toBe(
+		expect(links.some((a) => a.getAttribute("href") === "tel:+918690333111")).toBe(
 			true,
 		);
 		expect(
 			links.some((a) =>
-				(a.getAttribute("href") || "").startsWith("https://wa.me/919611771434"),
+				(a.getAttribute("href") || "").startsWith("https://wa.me/918690333111"),
 			),
 		).toBe(true);
-		expect(
-			links.some((a) => (a.getAttribute("href") || "").includes("8690333111")),
-		).toBe(false);
+		for (const link of links) {
+			const href = link.getAttribute("href") ?? "";
+			if (href.startsWith("tel:")) expect(href).toBe("tel:+918690333111");
+			if (href.startsWith("https://wa.me/")) {
+				expect(new URL(href).pathname).toBe("/918690333111");
+			}
+		}
 	});
 
 	it("exposes the answer-first block and FAQ for structured data", () => {

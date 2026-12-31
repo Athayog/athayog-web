@@ -37,7 +37,7 @@ export default function PageJsonLd() {
 				slogan: "A Sanctum For The Spirit",
 				description:
 					"Yoga and wellness academy in Indiranagar, Bengaluru offering group classes, personal training, teacher training and workshops, with Yoga Alliance, SVYASA and AYUSH recognition.",
-				telephone: "+91-9611771434",
+				telephone: "+91-8690333111",
 				address: {
 					"@type": "PostalAddress",
 					streetAddress:

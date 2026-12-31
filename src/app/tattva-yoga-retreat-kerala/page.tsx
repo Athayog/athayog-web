@@ -119,7 +119,7 @@ export default function TattvaPage() {
 								className={[styles["btn"], styles["btn--ghost"]].join(
 									" ",
 								)}
-								href="https://wa.me/919611771434?text=Hi%20Athayog%20Living%2C%20I%27d%20like%20to%20know%20more%20about%20the%20TATTVA%20retreat%20in%20Kerala%20%286%E2%80%9311%20February%202027%29."
+								href="https://wa.me/918690333111?text=Hi%20Athayog%20Living%2C%20I%27d%20like%20to%20know%20more%20about%20the%20TATTVA%20retreat%20in%20Kerala%20%286%E2%80%9311%20February%202027%29."
 								target="_blank"
 								rel="noopener noreferrer"
 							>
@@ -797,7 +797,7 @@ export default function TattvaPage() {
 							className={[styles["price__ask"], styles["textlink"]].join(
 								" ",
 							)}
-							href="https://wa.me/919611771434?text=Hi%20Athayog%20Living%2C%20I%27d%20like%20to%20know%20the%20private%20room%20price%20for%20the%20TATTVA%20retreat%20in%20Kerala%20%286%E2%80%9311%20February%202027%29."
+							href="https://wa.me/918690333111?text=Hi%20Athayog%20Living%2C%20I%27d%20like%20to%20know%20the%20private%20room%20price%20for%20the%20TATTVA%20retreat%20in%20Kerala%20%286%E2%80%9311%20February%202027%29."
 							target="_blank"
 							rel="noopener noreferrer"
 						>
@@ -1045,9 +1045,8 @@ export default function TattvaPage() {
 							<summary>How do I reserve a place?</summary>
 							<p>
 								Send your name and WhatsApp number through the form on
-								this page, or message Athayog Living on WhatsApp at +91
-								96117 71434. You can also call +91 86903 33111. The team
-								replies with the next steps.
+								this page. You can also reach us by phone or WhatsApp at
+								+91 86903 33111. The team replies with the next steps.
 							</p>
 						</details>
 					</div>
@@ -1093,11 +1092,11 @@ export default function TattvaPage() {
 							or message{" "}
 							<a
 								className={styles["textlink"]}
-								href="https://wa.me/919611771434?text=Hi%20Athayog%20Living%2C%20I%27d%20like%20to%20know%20more%20about%20the%20TATTVA%20retreat%20in%20Kerala%20%286%E2%80%9311%20February%202027%29."
+								href="https://wa.me/918690333111?text=Hi%20Athayog%20Living%2C%20I%27d%20like%20to%20know%20more%20about%20the%20TATTVA%20retreat%20in%20Kerala%20%286%E2%80%9311%20February%202027%29."
 								target="_blank"
 								rel="noopener noreferrer"
 							>
-								<span className={styles["nowrap"]}>+91 96117 71434</span>
+								<span className={styles["nowrap"]}>+91 86903 33111</span>
 							</a>{" "}
 							on WhatsApp.
 						</p>
@@ -1131,7 +1130,7 @@ export default function TattvaPage() {
 				</a>
 				<a
 					className={[styles["btn"], styles["btn--ghost"]].join(" ")}
-					href="https://wa.me/919611771434?text=Hi%20Athayog%20Living%2C%20I%27d%20like%20to%20know%20more%20about%20the%20TATTVA%20retreat%20in%20Kerala%20%286%E2%80%9311%20February%202027%29."
+					href="https://wa.me/918690333111?text=Hi%20Athayog%20Living%2C%20I%27d%20like%20to%20know%20more%20about%20the%20TATTVA%20retreat%20in%20Kerala%20%286%E2%80%9311%20February%202027%29."
 					target="_blank"
 					rel="noopener noreferrer"
 				>
