@@ -308,8 +308,8 @@ export default function GroupClassesPage() {
 						>
 							Also on the timetable: <strong>Yoga with Props</strong>,{" "}
 							<strong>Trataka Pranayama</strong>,{" "}
-							<strong>Deep Space</strong>, and <strong>Aerial Yoga</strong>{" "}
-							(a paid, per-session class).
+							<strong>Wheel Yoga</strong>, <strong>Power Yoga</strong>, and{" "}
+							<strong>Aerial Yoga</strong> (a paid, per-session class).
 						</p>
 					</Reveal>
 				</div>
@@ -320,12 +320,11 @@ export default function GroupClassesPage() {
 				<div className="wrap">
 					<Reveal>
 						<div className="section-head">
-							<span className="eyebrow">December 2026 schedule</span>
+							<span className="eyebrow">January 2027 schedule</span>
 							<h2>Group class timetable: Indiranagar</h2>
 							<p className="lead">
 								Morning and evening batches, seven days a week. Pick a
-								time that fits your life. Schedule valid for December
-								2026.
+								time that fits your life. Schedule valid for January 2027.
 							</p>
 						</div>
 					</Reveal>
@@ -350,76 +349,54 @@ export default function GroupClassesPage() {
 									</tr>
 									<tr>
 										<td className={styles.tcol}>6:00–7:00</td>
-										<td>Universal Harmony</td>
 										<td>Transcending Transition</td>
-										<td>Yoga with Props</td>
-										<td>Hatha Vinyasa</td>
+										<td>Wheel Yoga</td>
+										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
 										<td>Rhythm of being</td>
+										<td>Power Yoga</td>
 										<td>Yoga with Props</td>
-										<td>Uttama Sadhana (Advance Asana)</td>
+										<td>Universal Harmony</td>
 									</tr>
 									<tr>
 										<td className={styles.tcol}>7:00–8:00</td>
 										<td>Rhythm of being</td>
-										<td>Universal Harmony</td>
-										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
-										<td>Yoga with Props</td>
 										<td>Transcending Transition</td>
-										<td>Uttama Sadhana (Advance Asana)</td>
-										<td>Hatha Vinyasa</td>
+										<td>Power Yoga</td>
+										<td>Yoga with Props</td>
+										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
+										<td>Wheel Yoga</td>
+										<td>Universal Harmony</td>
 									</tr>
 									<tr>
 										<td className={styles.tcol}>8:00–9:00</td>
-										<td>Hatha Vinyasa</td>
-										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
-										<td>Rhythm of being</td>
-										<td>Transcending Transition</td>
-										<td>Yoga with Props</td>
+										<td>Wheel Yoga</td>
 										<td>Universal Harmony</td>
 										<td>Transcending Transition</td>
+										<td>Power Yoga</td>
+										<td>Yoga with Props</td>
+										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
+										<td>Rhythm of being</td>
 									</tr>
 									<tr>
 										<td className={styles.tcol}>9:00–10:00</td>
-										<td></td>
-										<td></td>
-										<td></td>
-										<td></td>
-										<td></td>
+										<td>Power Yoga</td>
 										<td>Rhythm of being</td>
-										<td></td>
+										<td>Universal Harmony</td>
+										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
+										<td>Wheel Yoga</td>
+										<td>Rhythm of being</td>
+										<td>Transcending Transition</td>
 									</tr>
 									<tr>
-										<td className={styles.tcol}>9:30–10:30</td>
-										<td>Rhythm of being</td>
-										<td>Hatha Vinyasa</td>
+										<td className={styles.tcol}>10:00–11:00</td>
+										<td>Transcending Transition</td>
+										<td>Wheel Yoga</td>
 										<td>Yoga with Props</td>
 										<td>Universal Harmony</td>
 										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
-										<td></td>
-										<td>Uttama Sadhana (Advance Asana)</td>
-									</tr>
-									<tr>
-										<td className={styles.tcol}>10:00–11:30</td>
-										<td></td>
-										<td></td>
-										<td></td>
-										<td></td>
-										<td></td>
+										<td>Power Yoga</td>
 										<td className={styles.tdPaid}>
-											Aerial Yoga (paid)
-										</td>
-										<td></td>
-									</tr>
-									<tr>
-										<td className={styles.tcol}>10:30–12:00</td>
-										<td></td>
-										<td></td>
-										<td></td>
-										<td></td>
-										<td></td>
-										<td></td>
-										<td className={styles.tdPaid}>
-											Aerial Yoga (paid)
+											Aerial Yoga (paid) (10:00–11:30 AM)
 										</td>
 									</tr>
 									<tr className={styles.sec}>
@@ -427,56 +404,72 @@ export default function GroupClassesPage() {
 									</tr>
 									<tr>
 										<td className={styles.tcol}>4:00–5:00</td>
-										<td>Universal Harmony</td>
 										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
-										<td>Rhythm of being</td>
-										<td>Uttama Sadhana (Advance Asana)</td>
+										<td>Wheel Yoga</td>
+										<td>Power Yoga</td>
+										<td>Universal Harmony</td>
 										<td>Transcending Transition</td>
 										<td>Yoga with Props</td>
 										<td>Rhythm of being</td>
 									</tr>
 									<tr>
 										<td className={styles.tcol}>5:00–6:00</td>
-										<td>Transcending Transition</td>
+										<td>Power Yoga</td>
+										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
+										<td>Yoga with Props</td>
 										<td>Rhythm of being</td>
 										<td>Universal Harmony</td>
-										<td>Yoga with Props</td>
-										<td>Hatha Vinyasa</td>
-										<td>Rhythm of being</td>
-										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
+										<td>Transcending Transition</td>
+										<td>Wheel Yoga</td>
 									</tr>
 									<tr>
 										<td className={styles.tcol}>6:00–7:00</td>
-										<td>Hatha Vinyasa</td>
-										<td>Transcending Transition</td>
 										<td>Rhythm of being</td>
+										<td>Universal Harmony</td>
+										<td>Wheel Yoga</td>
 										<td>Transcending Transition</td>
-										<td>Universal Harmony</td>
-										<td>Deep Space</td>
-										<td>Universal Harmony</td>
+										<td>Yoga with Props</td>
+										<td>Power Yoga</td>
+										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
 									</tr>
 									<tr>
-										<td className={styles.tcol}>7:30–8:30</td>
-										<td>Rhythm of being</td>
+										<td className={styles.tcol}>7:00–8:00</td>
 										<td>Universal Harmony</td>
+										<td>Yoga with Props</td>
 										<td>Transcending Transition</td>
 										<td>Trataka Pranayama</td>
+										<td>Uttama Sadhana (Inversions / Arm Balance)</td>
+										<td>Rhythm of being</td>
+										<td>Wheel Yoga</td>
+									</tr>
+									<tr>
+										<td className={styles.tcol}>8:00–9:15</td>
 										<td className={styles.tdPaid}>
 											Aerial Yoga (paid)
 										</td>
-										<td>Universal Harmony</td>
-										<td>Yoga with Props</td>
+										<td className={styles.tdPaid}>
+											Aerial Yoga (paid)
+										</td>
+										<td className={styles.tdPaid}>
+											Aerial Yoga (paid)
+										</td>
+										<td className={styles.tdPaid}>
+											Aerial Yoga (paid)
+										</td>
+										<td className={styles.tdPaid}>
+											Aerial Yoga (paid)
+										</td>
+										<td className={styles.tdPaid}>
+											Aerial Yoga (paid)
+										</td>
+										<td></td>
 									</tr>
 								</tbody>
 							</table>
 						</div>
 					</Reveal>
 					<div className={styles.legend}>
-						<span>Beginner-friendly / open to all</span>
-						<span>Intermediate</span>
-						<span>Advanced</span>
-						<span>Meditation / Pranayama</span>
-						<span style={{ color: "var(--clay)" }}>Aerial Yoga (paid)</span>
+						Download the PDF to see the level of each class.
 					</div>
 					<div className={styles.schedNote}>
 						<ul>
@@ -492,7 +485,7 @@ export default function GroupClassesPage() {
 					</div>
 					<div style={{ marginTop: 22 }}>
 						<a
-							href="/Schedule_December.pdf"
+							href="/schedule-group-classes.pdf?v=2027-01"
 							className="btn btn-ghost"
 							target="_blank"
 							rel="noopener noreferrer"
@@ -920,10 +913,10 @@ export default function GroupClassesPage() {
 									<span className={styles.faqIcon}>+</span>
 								</summary>
 								<div className={styles.faqAnswer}>
-									Morning batches run from 6:00 AM to 12:00 PM and
-									evening batches from 4:00 PM to 8:30 PM, seven days a
-									week. Download the latest schedule PDF for the full
-									weekly timetable.
+									Morning classes run from 6:00 AM to 11:00 AM, with
+									Sunday Aerial Yoga ending at 11:30 AM. Evening classes
+									start at 4:00 PM and end at 9:15 PM Monday through
+									Saturday and 8:00 PM on Sunday.
 								</div>
 							</details>
 							<details>
@@ -1067,7 +1060,7 @@ export default function GroupClassesPage() {
 						<Reveal>
 							<a
 								className={styles.ex}
-								href="/Schedule_December.pdf"
+								href="/schedule-group-classes.pdf?v=2027-01"
 								target="_blank"
 								rel="noopener noreferrer"
 							>
