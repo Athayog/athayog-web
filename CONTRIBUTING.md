@@ -32,8 +32,17 @@ Use Conventional Commit titles:
 <type>(<scope>): <imperative summary>
 ```
 
-Common types include `feat`, `fix`, `docs`, `refactor`, `perf`, `test`,
+Allowed types are `feat`, `fix`, `docs`, `refactor`, `perf`, `test`,
 `chore`, `build`, and `ci`.
+
+Use a lowercase scope such as `schedule` or `deps-dev` and start the summary
+with a lowercase imperative verb and an object. Keep PR numbers and final periods
+out of the title. For example, `fix(contact): update the WhatsApp number`.
+
+Husky checks the commit subject and CI checks the PR title, including edits.
+Run `npm run prepare` after cloning if Git hooks are inactive. To test a title,
+run `echo "docs(repo): clarify the contribution guide" | npx commitlint`.
+Use the validated PR title when squash merging.
 
 Pull requests should include:
 

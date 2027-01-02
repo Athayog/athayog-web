@@ -1,5 +1,16 @@
 # AGENTS.md — Athayog Web
 
+## Mandatory AI commit and pull request titles
+
+- Use `<type>(<scope>): <imperative summary>` for every commit subject, PR title
+  and squash title you write. Always include a short lowercase scope.
+- Choose `feat`, `fix`, `docs`, `refactor`, `perf`, `test`, `chore`, `build` or `ci`.
+  Start the summary with a lowercase verb. Omit trailing periods and PR numbers.
+- Check the title before committing, opening a PR or squash merging, including
+  titles GitHub fills in automatically. Correct any mismatch before proceeding.
+- Follow [the AI workflow](docs/ai-workflow.md#pull-request-and-commit-workflow).
+  Example: `feat(schedule): update the January 2027 Indiranagar timetable`.
+
 ## Framework: Next.js 16 (NOT your training data)
 
 - **Read `node_modules/next/dist/docs/` before writing any Next.js code.** APIs, conventions, and file structure differ from older versions.
