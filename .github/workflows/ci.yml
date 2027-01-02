@@ -4,6 +4,7 @@ on:
     push:
         branches: [main, master]
     pull_request:
+        types: [opened, synchronize, reopened, edited, ready_for_review]
         branches: [main, master]
 
 permissions:
@@ -39,6 +40,12 @@ jobs:
 
             - name: Install dependencies
               run: npm ci --legacy-peer-deps
+
+            - name: Validate pull request title
+              if: github.event_name == 'pull_request'
+              env:
+                  PR_TITLE: ${{ github.event.pull_request.title }}
+              run: printf '%s\n' "$PR_TITLE" | node_modules/.bin/commitlint
 
             - name: Guard Firebase Admin major version (Vercel CJS compat)
               run: node -e "const v=require('./node_modules/firebase-admin/package.json').version; if (!v.startsWith('12.')) { console.error('firebase-admin v'+v+' is not Vercel/CJS compatible - keep the 12.x line (jose@4). See docs/deployment.md'); process.exit(1); }"

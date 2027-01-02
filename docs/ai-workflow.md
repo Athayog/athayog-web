@@ -78,19 +78,35 @@ These are the rules that keep the project from becoming a mystery again:
 Use a short-lived branch created from `main` using the pattern
 `<type>/<short-description>`, for example `docs/create-security-policy`.
 
-Use Conventional Commits for commit and pull request titles:
+AI agents must use Conventional Commits for commit subjects, pull request titles
+and squash merge titles.
 
 ```text
 <type>(<scope>): <imperative summary>
 ```
 
-Common types are `feat`, `fix`, `docs`, `refactor`, `perf`, `test`, `chore`,
-`build`, and `ci`. Use a scope when it adds useful context, keep the summary
-concise and lowercase, and do not add a period or the issue number. GitHub adds
-the pull request number automatically.
+Choose `feat`, `fix`, `docs`, `refactor`, `perf`, `test`, `chore`, `build` or `ci`.
+Use a short lowercase scope that names the affected area. Start with a lowercase
+imperative verb and retain normal capitalization for names and acronyms. Omit
+the trailing period and leave PR numbering to GitHub.
+
+1. Before committing, check the proposed subject against the format above.
+   Verify the result with `git log -1 --format=%s` before pushing.
+2. Before opening a PR, check the title even if GitHub generated it. For a
+   single commit, reuse its compliant subject. For multiple commits, summarize
+   the complete change.
+3. When authorized to squash merge, check the final title against the PR title.
+   Correct mismatches before merging. Never rewrite shared history to fix wording.
+
+Husky runs Commitlint from `.husky/commit-msg`. The CI workflow checks PR titles
+on creation, edits, reopening, updates and readiness for review. Both use
+`commitlint.config.mjs`. The checks enforce structure. Review the verb and
+meaning manually. Use the approved PR title for the squash commit.
 
 Examples:
 
+- `feat(schedule): update the January 2027 Indiranagar timetable`
+- `fix(contact): update the sitewide call and WhatsApp number`
 - `docs(security): add project security policy`
 - `fix(payments): keep displayed plans in sync with checkout`
 - `feat(forms): add picnic registration form`
