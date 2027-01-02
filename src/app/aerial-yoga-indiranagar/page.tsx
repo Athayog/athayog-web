@@ -11,7 +11,7 @@ import styles from "@/app/aerial-yoga-indiranagar/AerialYoga.module.css";
 export const metadata: Metadata = {
 	title: "Aerial Yoga Classes in Indiranagar, Bangalore | ₹699 a Session | Athayog Living",
 	description:
-		"Aerial yoga in Indiranagar, Bengaluru at Athayog Living — silk hammock-supported practice that builds strength, flexibility and balance while gently decompressing the spine. Friday 7:30 PM & Sunday 10:30 AM. ₹699 per session. Limited slots — book your class.",
+		"Aerial yoga in Indiranagar, Bengaluru at Athayog Living — silk hammock-supported practice that builds strength, flexibility and balance while gently decompressing the spine. Monday–Saturday 8:00 PM & Sunday 10:00 AM. ₹699 per session. Limited slots — book your class.",
 	alternates: { canonical: "https://athayogliving.com/aerial-yoga-indiranagar" },
 };
 
@@ -73,8 +73,8 @@ export default function AerialYogaPage() {
 							decompressing the spine.
 						</p>
 						<span className={styles.priceChip}>
-							<strong>₹699 per session</strong> · Friday 7:30 PM &amp;
-							Sunday 10:30 AM · limited slots
+							<strong>₹699 per session</strong> · Monday–Saturday 8:00 PM
+							&amp; Sunday 10:00 AM · limited slots
 						</span>
 						<div className={styles.heroCta}>
 							<a href="#book" className="btn btn-primary">
@@ -121,8 +121,8 @@ export default function AerialYogaPage() {
 								{CALENDAR_SVG}
 							</span>
 							<span>
-								<span className={styles.slotDay}>Friday</span>
-								<span className={styles.slotTime}>7:30 PM</span>
+								<span className={styles.slotDay}>Monday–Saturday</span>
+								<span className={styles.slotTime}>8:00–9:15 PM</span>
 							</span>
 						</div>
 						<div className={styles.slot}>
@@ -131,7 +131,7 @@ export default function AerialYogaPage() {
 							</span>
 							<span>
 								<span className={styles.slotDay}>Sunday</span>
-								<span className={styles.slotTime}>10:30 AM</span>
+								<span className={styles.slotTime}>10:00–11:30 AM</span>
 							</span>
 						</div>
 					</div>
@@ -154,9 +154,10 @@ export default function AerialYogaPage() {
 							your body weight, which lets you move into postures with
 							better alignment and less strain, building strength,
 							flexibility and balance while gently decompressing the spine.
-							At Athayog Living in Indiranagar, aerial classes run Friday at
-							7:30 PM and Sunday at 10:30 AM for ₹699 a session, and are
-							suitable for beginners and experienced practitioners alike.
+							At Athayog Living in Indiranagar, aerial classes run
+							Monday–Saturday at 8:00 PM and Sunday at 10:00 AM for ₹699 a
+							session, and are suitable for beginners and experienced
+							practitioners alike.
 						</p>
 					</Reveal>
 				</div>
@@ -295,7 +296,7 @@ export default function AerialYogaPage() {
 								<h3>Book your slot</h3>
 								<p>
 									Slots are limited, so reserve your hammock ahead of
-									Friday or Sunday class.
+									your class.
 								</p>
 							</div>
 							<div className={styles.step}>
@@ -466,8 +467,8 @@ export default function AerialYogaPage() {
 									<li>Hammock &amp; equipment provided</li>
 									<li>Warm-up to deep relaxation</li>
 									<li>Beginner-friendly guidance</li>
-									<li>Friday 7:30 PM slot</li>
-									<li>Sunday 10:30 AM slot</li>
+									<li>Monday–Saturday 8:00 PM slot</li>
+									<li>Sunday 10:00 AM slot</li>
 								</ul>
 							</div>
 							<div className={styles.pcardBuy}>
@@ -512,9 +513,10 @@ export default function AerialYogaPage() {
 									Book your aerial yoga class today
 								</h2>
 								<p>
-									Tell us which slot you&apos;d like, Friday 7:30 PM or
-									Sunday 10:30 AM, and we&apos;ll confirm your hammock.
-									New to aerial? Say so, and we&apos;ll look after you.
+									Tell us which slot you&apos;d like, Monday–Saturday
+									8:00 PM or Sunday 10:00 AM, and we&apos;ll confirm
+									your hammock. New to aerial? Say so, and we&apos;ll
+									look after you.
 								</p>
 							</div>
 							<MagnetForm />
@@ -588,8 +590,8 @@ export default function AerialYogaPage() {
 					<Reveal>
 						<h2>Fly beyond limits. Flow beyond fear.</h2>
 						<p>
-							Friday 7:30 PM · Sunday 10:30 AM · ₹699 a session · limited
-							slots.
+							Monday–Saturday 8:00 PM · Sunday 10:00 AM · ₹699 a session ·
+							limited slots.
 						</p>
 						<a href="#book" className="btn btn-cream">
 							Book Your Class Today
@@ -713,9 +715,9 @@ export default function AerialYogaPage() {
 									<span className={styles.faqIcon}>+</span>
 								</summary>
 								<div className={styles.faqAnswer}>
-									Aerial yoga runs twice a week at our Indiranagar
-									studio: <strong>Friday at 7:30 PM</strong> and{" "}
-									<strong>Sunday at 10:30 AM</strong>.
+									Aerial yoga runs daily at our Indiranagar studio:{" "}
+									<strong>Monday–Saturday at 8:00 PM</strong> and{" "}
+									<strong>Sunday at 10:00 AM</strong>.
 								</div>
 							</details>
 							<details>
@@ -863,8 +865,8 @@ export default function AerialYogaPage() {
 						<h2>Aerial yoga is here. Come and try it.</h2>
 						<p>
 							Silk-hammock yoga at Athayog Living, Indiranagar: ₹699 a
-							session, Friday evenings and Sunday mornings. Slots are
-							limited.
+							session, Monday through Saturday evenings and Sunday mornings.
+							Slots are limited.
 						</p>
 						<div className="final-cta">
 							<a href="#book" className="btn btn-cream">
@@ -986,13 +988,22 @@ export default function AerialYogaPage() {
 								hoursAvailable: [
 									{
 										"@type": "OpeningHoursSpecification",
-										dayOfWeek: "Friday",
-										opens: "19:30",
+										dayOfWeek: [
+											"Monday",
+											"Tuesday",
+											"Wednesday",
+											"Thursday",
+											"Friday",
+											"Saturday",
+										],
+										opens: "20:00",
+										closes: "21:15",
 									},
 									{
 										"@type": "OpeningHoursSpecification",
 										dayOfWeek: "Sunday",
-										opens: "10:30",
+										opens: "10:00",
+										closes: "11:30",
 									},
 								],
 							},
@@ -1029,7 +1040,7 @@ export default function AerialYogaPage() {
 										name: "When are the aerial yoga classes in Indiranagar?",
 										acceptedAnswer: {
 											"@type": "Answer",
-											text: "Aerial yoga runs twice a week at Athayog Living, Indiranagar: Friday at 7:30 PM and Sunday at 10:30 AM.",
+											text: "Aerial yoga runs daily at Athayog Living, Indiranagar: Monday–Saturday at 8:00 PM and Sunday at 10:00 AM.",
 										},
 									},
 									{

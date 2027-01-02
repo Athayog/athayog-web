@@ -171,7 +171,7 @@ export default function MagnetForm() {
 					<div>
 						<input
 							type="text"
-							placeholder="Preferred slot (Fri 7:30 PM / Sun 10:30 AM)"
+							placeholder="Preferred slot (Mon–Sat 8:00 PM / Sun 10:00 AM)"
 							aria-label="Preferred slot"
 							className={
 								field.state.meta.errors?.length

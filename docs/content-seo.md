@@ -110,7 +110,9 @@ paragraphs. Plain text without the markers renders as before.
 - Group class timetable → update the month-specific rows in
   `src/app/group-classes-indiranagar/page.tsx` from the approved schedule, and
   replace `public/schedule-group-classes.pdf` with the matching PDF. Keep the
-  month label, HTML table, and downloadable PDF in sync.
+  month label, HTML table, FAQ and both PDF links in sync. Refresh the
+  `?v=YYYY-MM` query and check the aerial yoga page, structured data and
+  enquiry form against the same timetable.
 - Sitemap/robots → edit `src/app/sitemap.ts` / `src/app/robots.ts` and rebuild.
 - OG image → `src/app/opengraph-image.tsx` (brand colors/tokens from
   `globals.css`).
